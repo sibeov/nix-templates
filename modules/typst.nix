@@ -24,14 +24,14 @@ in
     # Include PDF viewer
     includePdfViewer = lib.mkOption {
       type = lib.types.bool;
-      default = true;
+      default = false;
       description = "Include a PDF viewer (zathura)";
     };
 
     # Watch mode support
     includeWatchTools = lib.mkOption {
       type = lib.types.bool;
-      default = true;
+      default = false;
       description = "Include tools for watch mode (automatic recompilation)";
     };
 
@@ -77,7 +77,6 @@ in
 
         # LSP
         lspPkgs = lib.optionals cfg.includeLsp [
-          pkgs.typst-lsp
           pkgs.tinymist
         ];
 

@@ -71,7 +71,7 @@ in
             {202}FPGA Development Environment{reset}
             {bold}OSS CAD Suite ${oss-cad-suite.version}{reset}
 
-            Tools: yosys, nextpnr, gtkwave, verilator (oss-cad-suite) + verible
+            Tools: yosys, nextpnr, surfer, verilator (oss-cad-suite) + verible
             $(type -p menu &>/dev/null && menu)
           '';
 

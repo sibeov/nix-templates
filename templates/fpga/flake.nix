@@ -52,7 +52,6 @@
           # Additional SystemVerilog development tools
           extraTools = [
             pkgs.verible # SystemVerilog linter/formatter for IDE integration
-            pkgs.surfer # Extensible and Snappy Waveform Viewer
           ];
         in
         {

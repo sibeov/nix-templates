@@ -180,7 +180,6 @@ in
                 pkgs.typst
               ]
               ++ lib.optionals config.templates.typst.includeLsp [
-                pkgs.typst-lsp
                 pkgs.tinymist
               ]
               ++ lib.optionals config.templates.typst.includeFonts [
